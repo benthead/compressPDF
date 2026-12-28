@@ -10,7 +10,7 @@ gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook \
 
 It also has these export options:
 
-- **Quality presets**: Screen, eBook (default), Printer, Prepress, Default; **compatibility** 1.4–2.0 (default 2.0, the current PDF standard; your Linux script used 1.4).
+- **Quality presets**: Screen, eBook (default), Printer, Prepress, Default; **compatibility** 1.4–2.0 (default 2.0, the current PDF standard).
 - **Optimize Images for Screen**: 72 dpi JPEG for colour and grey images.
 - **Create PDF/A**: PDF/A-1b, 2b or 3b.
 - **Create Linearized PDF** (Fast Web View).
@@ -21,6 +21,10 @@ It also has these export options:
 - **Size estimates before compressing**, for each file and in total, updated whenever you change a setting that affects size.
 
 Everything it needs is inside the app. It does not depend on Homebrew or on any libraries installed on the recipient's Mac.
+
+## Download
+
+Get the signed and notarized app from the [Releases](https://github.com/benthead/compressPDF/releases) page: open the `.dmg` and drag **Compress PDF** to Applications.
 
 ## Command line
 
@@ -120,7 +124,11 @@ This builds the app and signs both helpers and the app with the hardened runtime
 
 ## Licence
 
-Ghostscript is licensed under the **GNU AGPL v3**, so this app is AGPL-3.0 too (see `LICENSE`). When you distribute the app:
+Copyright (C) 2026 John Benson
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU Affero General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY; see `LICENSE` for details.
+
+Ghostscript is licensed under the **GNU AGPL v3**, so this app is AGPL-3.0 too. When you distribute the app:
 - also offer its source, meaning this repository including the build scripts;
 - offer the exact Ghostscript source, which `release.sh` copies to `dist/`.
 

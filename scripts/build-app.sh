@@ -39,10 +39,17 @@ for l in $TESS_LANGS; do cp "vendor/tessdata/$l.traineddata" "$APP/Contents/Reso
 cp vendor/gs/licenses/* vendor/qpdf/licenses/* "$APP/Contents/Resources/Licenses/"
 cp LICENSE "$APP/Contents/Resources/Licenses/CompressPDF-LICENSE.txt"
 cat > "$APP/Contents/Resources/Licenses/README.txt" <<EOF
-Compress PDF $VERSION is free software under the GNU Affero General Public
-License v3 (see CompressPDF-LICENSE.txt). Its source code, including the
-scripts that build the bundled tools, is available from the project's
-repository. Bundled components and their licenses:
+Compress PDF $VERSION
+Copyright (C) 2026 John Benson
+
+Compress PDF is free software under the GNU Affero General Public License v3
+(see CompressPDF-LICENSE.txt). Its complete source code, including the scripts
+that build the bundled tools, is available at:
+
+  https://github.com/benthead/compressPDF
+
+Each release there also carries the exact Ghostscript source code this app
+was built from. Bundled components and their licenses:
 
   Ghostscript   AGPL-3.0     Ghostscript-*.txt, SOURCE.txt (exact source)
   Tesseract     Apache-2.0   Tesseract-LICENSE.txt   (built into Ghostscript)

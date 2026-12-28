@@ -26,8 +26,12 @@ struct CompressPDFApp: App {
                 Button("Third-Party Licenses") {
                     if let url = Toolbox.licensesURL { NSWorkspace.shared.open(url) }
                 }
+                Button("Compress PDF Source Code") {
+                    NSWorkspace.shared.open(URL(string: "https://github.com/benthead/compressPDF")!)
+                }
                 Button("Ghostscript Source Code") {
-                    NSWorkspace.shared.open(URL(string: "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases")!)
+                    // Each release carries the exact Ghostscript source it was built from.
+                    NSWorkspace.shared.open(URL(string: "https://github.com/benthead/compressPDF/releases")!)
                 }
             }
         }
